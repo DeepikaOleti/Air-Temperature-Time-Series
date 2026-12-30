@@ -23,14 +23,6 @@ Source: https://d3ilbtxij3aepc.cloudfront.net/projects/AI-Capstone-Projects/PRAI
 ## Tools and Libraries
 Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, Statsmodels, Scikit-learn
 
-## Models and Results
-| Model | MAE | RMSE |
-|---|---|---|
-| [model 1] | [value] | [value] |
-| [model 2] | [value] | [value] |
-
-**Best model:** [model name]
-
 ## Key Insights
 - [e.g. warmest and coolest months]
 - [e.g. whether temperature shows a long-term trend]
