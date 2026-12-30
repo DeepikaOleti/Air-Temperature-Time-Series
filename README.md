@@ -9,10 +9,7 @@ This project analyses historical air temperature data and forecasts monthly mean
 To identify trend and seasonal patterns in temperature and build a model that predicts future monthly values.
 
 ## Dataset
-- Source: [dataset source]
-- Period: [start year] to [end year]
-- Frequency: Monthly
-- Target variable: [column name]
+Source: https://d3ilbtxij3aepc.cloudfront.net/projects/AI-Capstone-Projects/PRAICP-1003-AirTempTS.zip
 
 ## Workflow
 1. Data loading and cleaning
